@@ -36,3 +36,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 13  | B    | [day-13b-kick-counting.md](day-13b-kick-counting.md)                             | draft, needs doctor review |
 | 14  | A    | [day-14a-back-pain-in-pregnancy.md](day-14a-back-pain-in-pregnancy.md)           | draft, needs doctor review |
 | 14  | B    | [day-14b-patience-in-pregnancy.md](day-14b-patience-in-pregnancy.md)             | draft                      |
+| 15  | A    | [day-15a-pregnancy-care-in-winter.md](day-15a-pregnancy-care-in-winter.md)       | draft, needs doctor review |
+| 15  | B    | [day-15b-sanjhi-haryanvi-art.md](day-15b-sanjhi-haryanvi-art.md)                 | draft                      |
