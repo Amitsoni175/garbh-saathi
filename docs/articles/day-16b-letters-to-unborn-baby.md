@@ -6,6 +6,8 @@ title_hi: 'गर्भ में पल रहे बच्चे को चि
 slug: letter-to-unborn-baby
 keyword: 'letter to unborn baby'
 description: 'How to write a letter to your unborn baby: why it helps, simple prompts for each month of pregnancy, ideas for fathers and grandparents, and how to keep them.'
+topic: mind
+weeks: 1-40
 status: draft
 ---
 

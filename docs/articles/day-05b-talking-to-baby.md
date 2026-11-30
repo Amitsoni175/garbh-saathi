@@ -6,6 +6,8 @@ title_hi: 'गर्भ में बच्चे से बात करना:
 slug: talking-to-baby-in-womb
 keyword: 'how to talk to baby in womb'
 description: 'Simple, natural ways to talk to your baby during pregnancy, with example lines in English and Hindi, and what babies can hear and when.'
+topic: mind
+weeks: 16-40
 status: draft
 ---
 

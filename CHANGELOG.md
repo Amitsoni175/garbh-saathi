@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.7.0 · Hindi article pages, Read next, share images, Start here (2026-11-30)
+
+- Every article now also has its own **Hindi page** at `/hi/articles/<slug>/` (Hindi title,
+  description and FAQ structured data), linked to the English page with hreflang tags and in the
+  sitemap. New Hindi list at `/hi/articles/`.
+- **Read next**: three related, already-published articles at the end of every article, chosen
+  by topic and pregnancy weeks. **Week pages** list the articles that suit that week.
+- **Share images**: each article has its own preview card (English and Hindi title) for
+  WhatsApp, Facebook and X, drawn by `npm run og` into public/og/.
+- **Share on WhatsApp** button on articles, week pages, stories and the calendar, plus a floating
+  WhatsApp button on phones.
+- New **Start here** page (`/start-here/`): all articles grouped into eight topics, in the menu.
+- Articles can be refreshed: an `updated:` date shows "Updated" on the page, in structured data
+  and the sitemap. The daily writer refreshes one older article every Sunday.
+
 ## 1.6.0 · A story and thought for every pregnancy day, website calendar (2026-11-25)
 
 - Story, shloka and Thought of the Day now follow the **pregnancy day** (counted from the last

@@ -1,16 +1,37 @@
 import { readFile } from 'node:fs/promises';
 import { describe, expect, it } from 'vitest';
-import { faqFromMd, loadArticles, parseFrontMatter, splitLanguages } from './build.mjs';
-import { handle } from './gate.mjs';
-import { articleSlugFromPath, llmsTxt, rssXml, sitemapXml, slotTime } from './lib.mjs';
+import {
+  faqFromMd,
+  hindiSummary,
+  loadArticles,
+  parseFrontMatter,
+  relatedSlugs,
+  splitLanguages,
+} from './build.mjs';
+import { fillPlaceholders, handle } from './gate.mjs';
+import {
+  TOPICS,
+  articlePathInfo,
+  articleSlugFromPath,
+  articlesForWeek,
+  llmsTxt,
+  modifiedOf,
+  rssXml,
+  sitemapXml,
+  slotTime,
+} from './lib.mjs';
 import { DISCLAIMER } from './templates.mjs';
 
 const cfg = { startDate: '2026-11-24', startSlot: 1 };
-const art = (slug, publishAt) => ({
+const art = (slug, publishAt, extra = {}) => ({
   slug,
   publishAt,
   title: `T ${slug}`,
-  title_hi: '',
+  title_hi: `हि ${slug}`,
+  topic: 'body',
+  weeks: '',
+  updated: '',
+  ...extra,
   description: `D ${slug}`,
   category: 'Guide',
   emoji: '📘',
@@ -18,7 +39,10 @@ const art = (slug, publishAt) => ({
 });
 const data = {
   staticUrls: [{ path: '/', title: 'Home' }],
-  articles: [art('old', '2026-11-24T18:30:00+05:30'), art('soon', '2026-11-25T09:30:00+05:30')],
+  articles: [
+    art('old', '2026-11-24T18:30:00+05:30', { weeks: '16-28' }),
+    art('soon', '2026-11-25T09:30:00+05:30', { weeks: '20-22' }),
+  ],
 };
 const before = new Date('2026-11-25T09:29:00+05:30');
 const after = new Date('2026-11-25T09:30:00+05:30');
@@ -42,6 +66,9 @@ describe('publishing schedule', () => {
     expect(articleSlugFromPath('/articles/abc')).toBe('abc');
     expect(articleSlugFromPath('/articles/abc/index.html')).toBe('abc');
     expect(articleSlugFromPath('/stories/x/')).toBeNull();
+    expect(articlePathInfo('/hi/articles/abc/')).toEqual({ lang: 'hi', slug: 'abc' });
+    expect(articlePathInfo('/hi/articles/')).toEqual({ lang: 'hi', slug: '' });
+    expect(articlePathInfo('/articles/abc/')).toEqual({ lang: 'en', slug: 'abc' });
   });
 });
 
@@ -70,6 +97,58 @@ describe('edge gate', () => {
     expect(sitemapXml(data.staticUrls, data.articles, before)).not.toContain('/articles/soon/');
     expect(rssXml(data.articles, before)).not.toContain('/articles/soon/');
     expect(llmsTxt(data.staticUrls, data.articles, after)).toContain('/articles/soon/');
+  });
+
+  it('gates the Hindi pages too, and serves the Hindi list and Start here', async () => {
+    const r1 = await handle(
+      new Request('https://wombtales.in/hi/articles/soon/'),
+      before,
+      next,
+      data,
+    );
+    expect(r1.status).toBe(404);
+    const hiList = await (
+      await handle(new Request('https://wombtales.in/hi/articles/'), before, next, data)
+    ).text();
+    expect(hiList).toContain('<html lang="hi">');
+    expect(hiList).toContain('/hi/articles/old/');
+    expect(hiList).not.toContain('/hi/articles/soon/');
+    const start = await (
+      await handle(new Request('https://wombtales.in/start-here/'), before, next, data)
+    ).text();
+    expect(start).toContain('/articles/old/');
+    expect(start).not.toContain('/articles/soon/');
+  });
+
+  it('pairs English and Hindi pages in the sitemap', () => {
+    const map = sitemapXml(data.staticUrls, data.articles, before);
+    expect(map).toContain('<loc>https://wombtales.in/hi/articles/old/</loc>');
+    expect(map).toContain('hreflang="hi-IN" href="https://wombtales.in/hi/articles/old/"');
+    expect(map).not.toContain('/hi/articles/soon/');
+  });
+
+  it('fills Read next and week reading with published articles only', async () => {
+    const page = '<p><!--wt-related:en:soon,old--></p><!--wt-week:21-->';
+    const out = fillPlaceholders(page, data.articles, before);
+    expect(out).toContain('Read next');
+    expect(out).toContain('/articles/old/');
+    expect(out).not.toContain('/articles/soon/');
+    expect(out).toContain('Reading for week 21');
+    expect(articlesForWeek(data.articles, 21, after).map((a) => a.slug)).toEqual(['soon', 'old']);
+    expect(fillPlaceholders('<!--wt-related:en:soon-->', data.articles, before)).toBe('');
+    const served = await handle(
+      new Request('https://wombtales.in/pregnancy-week/21/'),
+      before,
+      () => new Response(page, { headers: { 'content-type': 'text/html' } }),
+      data,
+    );
+    expect(await served.text()).toContain('/articles/old/');
+  });
+
+  it('uses the update date when an article is refreshed', () => {
+    const a = art('x', '2026-11-24T18:30:00+05:30');
+    expect(modifiedOf(a)).toBe('2026-11-24');
+    expect(modifiedOf({ ...a, updated: '2027-01-10' })).toBe('2027-01-10');
   });
 
   it('leaves other pages alone', async () => {
@@ -110,7 +189,24 @@ describe('articles', () => {
       const all = (a.en + a.hi).toLowerCase();
       for (const banned of ['putra prapti', 'boy or girl', 'guaranteed', 'cure'])
         expect(all, `${a.file}: ${banned}`).not.toContain(banned);
+      expect(
+        TOPICS.map((t) => t.id),
+        `${a.file}: topic`,
+      ).toContain(a.meta.topic);
+      if (a.meta.weeks) expect(String(a.meta.weeks), a.file).toMatch(/^\d+-\d+$/);
+      expect(a.description_hi.length, a.file).toBeGreaterThan(40);
+      expect(a.description_hi.length, a.file).toBeLessThanOrEqual(160);
     }
+    const rel = relatedSlugs(
+      list.find((a) => a.slug === 'back-pain-in-pregnancy'),
+      list,
+    );
+    expect(rel).not.toContain('back-pain-in-pregnancy');
+    expect(rel.length).toBe(8);
+  });
+
+  it('makes a short Hindi description', () => {
+    expect(hindiSummary('# शीर्षक\n\nपहला **वाक्य** है।\n\n## आगे')).toBe('पहला वाक्य है।');
   });
 
   it('reads FAQ questions for structured data', () => {

@@ -67,8 +67,8 @@
   if (share) {
     const title = share.dataset.shareTitle;
     const url = location.href.split('#')[0];
-    const wa = share.querySelector('[data-whatsapp]');
-    if (wa) wa.href = `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`;
+    const waHref = `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`;
+    document.querySelectorAll('[data-whatsapp]').forEach((wa) => (wa.href = waHref));
     const native = share.querySelector('[data-share]');
     if (native) {
       if (!navigator.share) native.hidden = true;

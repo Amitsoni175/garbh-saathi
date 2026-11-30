@@ -6,6 +6,7 @@ title_hi: 'प्रेग्नेंसी में तीज: झूलो�
 slug: teej-in-pregnancy
 keyword: 'teej in pregnancy'
 description: 'Teej in pregnancy: how to enjoy Haryana’s monsoon festival of swings, mehendi and songs safely, with gentle tips on fasting, swings and sweets.'
+topic: stories
 status: draft
 ---
 

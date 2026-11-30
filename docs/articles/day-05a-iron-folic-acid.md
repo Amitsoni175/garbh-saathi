@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में आयरन और फ�
 slug: iron-folic-acid-pregnancy
 keyword: 'iron tablet in pregnancy in hindi'
 description: 'Why iron and folic acid matter in pregnancy, how to take the tablets so they work well, common side effects, and iron-rich Indian foods.'
+topic: food
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

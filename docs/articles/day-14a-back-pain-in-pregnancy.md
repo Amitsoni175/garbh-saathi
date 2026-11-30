@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में कमर दर्द: �
 slug: back-pain-in-pregnancy
 keyword: 'back pain in pregnancy'
 description: 'Back pain in pregnancy is very common. Why it happens, simple everyday relief for sitting, sleeping and lifting, and when to see your doctor or hospital.'
+topic: body
+weeks: 14-40
 status: draft (needs doctor review)
 ---
 

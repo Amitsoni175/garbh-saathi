@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में सेहतमंद भ
 slug: indian-pregnancy-diet-plan
 keyword: 'pregnancy diet chart in hindi'
 description: 'What to put on your plate each day in pregnancy using everyday Indian food: dal, roti, sabzi, curd, fruit. Plus what to limit and avoid.'
+topic: food
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

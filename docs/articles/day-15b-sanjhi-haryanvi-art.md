@@ -6,6 +6,7 @@ title_hi: 'सांझी: हरियाणा की दीवार कल�
 slug: sanjhi-haryana-wall-art
 keyword: 'sanjhi art haryana'
 description: 'Sanjhi art in Haryana: the Navratri wall goddess made of clay, stars and moons, its songs and meaning, and a simple, safe Sanjhi craft to make for your baby.'
+topic: stories
 status: draft
 ---
 

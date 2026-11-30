@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी हफ़्ते-दर-हफ़
 slug: pregnancy-week-by-week
 keyword: 'pregnancy week by week in hindi'
 description: 'How pregnancy weeks are counted, what the three trimesters mean, and how to use a weekly guide without worrying.'
+topic: trimesters
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

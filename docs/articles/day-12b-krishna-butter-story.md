@@ -6,6 +6,7 @@ title_hi: 'कृष्ण और माखन की मटकी: प्रे
 slug: krishna-butter-story-for-pregnancy
 keyword: 'krishna story for pregnancy'
 description: 'A Krishna story for pregnancy: little Krishna, the butter pot and Mother Yashoda’s rope, retold gently in English and Hindi with a line for your baby.'
+topic: stories
 status: draft
 ---
 

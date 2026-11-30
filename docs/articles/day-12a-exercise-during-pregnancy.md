@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में व्यायाम: �
 slug: exercise-during-pregnancy
 keyword: 'exercise during pregnancy'
 description: 'Exercise during pregnancy made simple: how much is usually advised, safe choices like walking and prenatal yoga, what to avoid and when to stop.'
+topic: body
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

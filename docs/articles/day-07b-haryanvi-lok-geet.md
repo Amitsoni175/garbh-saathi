@@ -6,6 +6,7 @@ title_hi: 'होने वाली माँओं के लिए हरि�
 slug: haryanvi-lok-geet-pregnancy
 keyword: 'haryanvi lok geet pregnancy'
 description: "Haryana's folk song traditions around pregnancy and birth, from Teej songs to jachcha geet, and how to keep them alive by singing to your baby."
+topic: stories
 status: draft
 ---
 

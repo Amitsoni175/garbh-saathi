@@ -6,6 +6,8 @@ title_hi: 'मॉर्निंग सिकनेस: घर के आसा�
 slug: morning-sickness-tips
 keyword: 'morning sickness tips in hindi'
 description: 'Why nausea happens in early pregnancy, simple Indian home tips that many mothers find helpful, and the signs that need a doctor.'
+topic: body
+weeks: 4-16
 status: draft (needs doctor review)
 ---
 

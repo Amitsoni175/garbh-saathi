@@ -6,6 +6,8 @@ title_hi: 'पहली तिमाही: हफ़्ते 1–12 में 
 slug: first-trimester-guide
 keyword: 'first trimester care in hindi'
 description: 'Common changes in the first trimester, simple everyday care, the first check-ups, and the signs that need a doctor straight away.'
+topic: trimesters
+weeks: 1-13
 status: draft (needs doctor review)
 ---
 

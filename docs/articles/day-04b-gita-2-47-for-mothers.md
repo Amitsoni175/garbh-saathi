@@ -6,6 +6,7 @@ title_hi: 'होने वाली माँओं के लिए गीत�
 slug: gita-2-47-pregnancy
 keyword: 'gita shlok for pregnancy with meaning'
 description: 'The famous Gita verse "karmanye vadhikaraste" explained simply for pregnancy, with a daily practice and a line to say to your baby.'
+topic: stories
 status: draft
 ---
 

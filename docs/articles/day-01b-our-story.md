@@ -6,6 +6,7 @@ title_hi: 'हमारी कहानी: हमने Wombtales क्यो�
 slug: our-story
 keyword: 'private pregnancy app'
 description: 'We tried more than ten pregnancy apps and none felt right. So we built a light, private, offline companion for a mother-to-be.'
+topic: garbh-sanskar
 status: ready (text approved in docs/OUR_STORY.md)
 ---
 

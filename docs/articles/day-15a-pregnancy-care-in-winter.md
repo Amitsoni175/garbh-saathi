@@ -6,6 +6,8 @@ title_hi: 'सर्दियों में प्रेग्नेंसी 
 slug: pregnancy-care-in-winter
 keyword: 'pregnancy care in winter'
 description: 'Pregnancy care in winter: seasonal Indian foods, staying warm safely, smog days, heaters and angithis, dry skin, and when to call your doctor.'
+topic: body
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

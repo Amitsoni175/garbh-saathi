@@ -6,6 +6,7 @@ title_hi: 'ध्रुव की कहानी: धैर्य और अट
 slug: dhruva-story-for-baby
 keyword: 'dhruv tara story in hindi'
 description: 'The Puranic story of young Dhruva who became the Pole Star, retold gently for mothers-to-be, with its lesson about patience.'
+topic: stories
 status: draft
 ---
 

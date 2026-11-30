@@ -6,6 +6,7 @@ title_hi: 'प्रेग्नेंसी के लिए श्लोक �
 slug: shlokas-for-pregnancy-with-meaning
 keyword: 'shlokas for pregnancy with meaning'
 description: 'Six short shlokas for pregnancy with meaning in English and Hindi, from waking up to bedtime, with their sources and an easy way to recite them.'
+topic: stories
 status: draft
 ---
 

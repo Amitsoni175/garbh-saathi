@@ -2,7 +2,23 @@
 
 Original articles for the website, following [../CONTENT_CALENDAR.md](../CONTENT_CALENDAR.md).
 One file per article: front matter (day, slot, title, Hindi title, slug, keyword, description,
-status), then the English text, then the Hindi text.
+topic, weeks, status, and `updated` once refreshed), then the English text, then the Hindi text.
+
+- `topic`: one of `garbh-sanskar`, `trimesters`, `food`, `body`, `baby`, `safety`, `mind`,
+  `stories` (see `TOPICS` in `site/lib.mjs`). It groups the article on /start-here/ and picks its
+  "Read next" links.
+- `weeks`: pregnancy weeks the article suits, like `16-28` (leave out for stories). The article is
+  then listed on those /pregnancy-week/ pages.
+- `updated`: `YYYY-MM-DD` when an article has been refreshed. It shows "Updated" on the page and
+  in the sitemap. Never change `slug`, `day` or `slot` when refreshing.
+
+Each article gets an English page (/articles/<slug>/) and a Hindi page (/hi/articles/<slug>/),
+linked to each other for search engines. After writing articles, run `npm run og` to draw their
+share images (public/og/<slug>.jpg) and commit them.
+
+**Weekly refresh (Sundays):** pick one published article older than 4 weeks, check its facts against
+the cited sources, add one useful FAQ or section in both languages, fix anything out of date, set
+`updated:` to today, and note it in the commit message ("Refresh: <slug>").
 
 Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. ___` → `published`.
 

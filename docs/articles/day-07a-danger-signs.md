@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी के खतरे के लक�
 slug: pregnancy-danger-signs
 keyword: 'pregnancy danger signs in hindi'
 description: 'The warning signs in pregnancy that need a doctor or hospital straight away, explained simply so the whole family can act fast.'
+topic: safety
+weeks: 1-40
 status: draft (needs doctor review — important)
 ---
 

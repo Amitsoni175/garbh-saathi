@@ -6,6 +6,8 @@ title_hi: 'दूसरी तिमाही: हफ़्ते 13–27 मे
 slug: second-trimester-guide
 keyword: 'second trimester care in hindi'
 description: "The second trimester simply explained: baby's growth, first kicks, the important scans and tests, common aches, and everyday care."
+topic: trimesters
+weeks: 14-27
 status: draft (needs doctor review)
 ---
 

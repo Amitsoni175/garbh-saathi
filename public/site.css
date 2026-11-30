@@ -483,6 +483,86 @@ a.card:hover {
   gap: 0.5rem;
   margin: 1.5rem 0;
 }
+.btn-whatsapp {
+  background: #25d366;
+  color: #08381c;
+  font-weight: 800;
+}
+.wa-float {
+  position: fixed;
+  right: 16px;
+  bottom: 18px;
+  z-index: 30;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.18);
+}
+@media (min-width: 900px) {
+  .wa-float {
+    display: none;
+  }
+}
+@media print {
+  .wa-float {
+    display: none;
+  }
+}
+
+/* Read next, week reading, Start here */
+.related {
+  margin: 1.5rem 0;
+}
+.related h2,
+.topic h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+.mini-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.mini-list a {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  font-weight: 700;
+}
+.mini-list .hi-link {
+  font-weight: 400;
+  font-size: 0.9rem;
+  margin-left: 0.4rem;
+}
+.topic-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.topic-chips .chip {
+  text-decoration: none;
+}
+.topic {
+  margin: 1rem 0;
+  scroll-margin-top: 5rem;
+}
+.start-links .card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  text-decoration: none;
+}
+.lang-link {
+  margin: 0.4rem 0;
+  font-weight: 700;
+}
 .more {
   text-align: center;
 }

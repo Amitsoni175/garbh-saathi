@@ -6,6 +6,7 @@ title_hi: 'अभिमन्यु: गर्भ में सीखने क�
 slug: abhimanyu-story-garbh-sanskar
 keyword: 'abhimanyu story garbh sanskar'
 description: 'The Mahabharata story of Abhimanyu, retold gently for mothers-to-be, with what it means for talking to your baby today.'
+topic: stories
 status: draft
 ---
 

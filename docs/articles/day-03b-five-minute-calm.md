@@ -6,6 +6,8 @@ title_hi: '5 मिनट की शांति: प्रेग्नेंस
 slug: pregnancy-breathing-exercise
 keyword: 'breathing exercise in pregnancy'
 description: 'A gentle 5-minute breathing routine in five parts, with no breath holding, safe positions and when to stop.'
+topic: mind
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

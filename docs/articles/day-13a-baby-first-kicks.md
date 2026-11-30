@@ -6,6 +6,8 @@ title_hi: 'बच्चे की पहली हलचल: कब महसू
 slug: baby-first-kicks-in-pregnancy
 keyword: 'baby kicks kab mehsoos hote hai'
 description: 'Baby kicks kab mehsoos hote hai? When most mothers feel the first movements, what they feel like, why it can take longer, and when to call the hospital.'
+topic: baby
+weeks: 16-28
 status: draft (needs doctor review)
 ---
 

@@ -6,6 +6,7 @@ title_hi: 'प्रेग्नेंसी में धैर्य: कब�
 slug: patience-in-pregnancy-kabir-gita
 keyword: 'kabir ke dohe for pregnancy'
 description: 'Kabir ke dohe for pregnancy and other wisdom on patience: Kabir, the Bhagavad Gita and the Tao Te Ching, with meanings and small daily practices.'
+topic: mind
 status: draft
 ---
 

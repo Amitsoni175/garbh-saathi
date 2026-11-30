@@ -6,6 +6,7 @@ title_hi: 'प्रह्लाद की कहानी: गर्भ मे�
 slug: prahlad-story-garbh-sanskar
 keyword: 'prahlad story in hindi for pregnancy'
 description: 'The story of Prahlad, who heard sage Narada’s teaching before he was born, retold gently for mothers-to-be, with a line to say to your baby.'
+topic: stories
 status: draft
 ---
 

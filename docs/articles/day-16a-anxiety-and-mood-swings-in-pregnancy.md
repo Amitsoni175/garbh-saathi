@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में घबराहट और
 slug: anxiety-in-pregnancy
 keyword: 'anxiety in pregnancy'
 description: 'Anxiety in pregnancy and mood swings are common. Why they happen, gentle ways to cope, how family can help, and when to talk to your doctor or a helpline.'
+topic: mind
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

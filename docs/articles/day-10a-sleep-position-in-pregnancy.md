@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में सोने की स�
 slug: sleep-position-in-pregnancy
 keyword: 'sleep position in pregnancy'
 description: 'Sleep position in pregnancy made simple: why side sleeping is advised from 28 weeks, pillow tips, and an easy bedtime routine for better rest.'
+topic: body
+weeks: 20-40
 status: draft (needs doctor review)
 ---
 

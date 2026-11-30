@@ -6,6 +6,8 @@ title_hi: 'गर्भ संस्कार क्या है? एक सर
 slug: what-is-garbh-sanskar
 keyword: 'garbh sanskar kya hai'
 description: 'Garbh Sanskar explained simply: what it is, what it is not, and easy daily practices for calm and bonding during pregnancy.'
+topic: garbh-sanskar
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में किक काउंट
 slug: kick-counting-in-pregnancy
 keyword: 'kick counting'
 description: 'Kick counting made simple: how to get to know your baby’s movement pattern from about 28 weeks, an easy daily routine, and when to call the hospital.'
+topic: baby
+weeks: 28-40
 status: draft (needs doctor review)
 ---
 

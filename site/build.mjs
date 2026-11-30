@@ -2,6 +2,7 @@
 /**
  * Builds the website pages next to the app in dist/:
  *   /articles/<slug>/      every written article (published on schedule by the edge function)
+ *   /hi/articles/<slug>/   the same article in Hindi, on its own address (hreflang-linked)
  *   /pregnancy-week/...    weeks 4–40 from the app's baby-size content
  *   /stories/...           every story from the app
  *   /thoughts/             all Thoughts of the Day
@@ -16,8 +17,19 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
-import { SITE, escapeXml as esc, llmsTxt, sitemapXml, slotTime } from './lib.mjs';
-import { disclaimerBox, langToggle, page, searchBox, shareBar } from './templates.mjs';
+import { ogPathFor } from './og.mjs';
+import {
+  SITE,
+  TOPICS,
+  altLinks,
+  articleUrl,
+  escapeXml as esc,
+  llmsTxt,
+  modifiedOf,
+  sitemapXml,
+  slotTime,
+} from './lib.mjs';
+import { disclaimerBox, langToggle, page, searchBox, shareBar, waFloat } from './templates.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, process.argv[2] ?? 'dist');
@@ -117,8 +129,61 @@ async function loadArticles() {
       emoji: guide ? '📘' : '🪷',
       readingMin: Math.max(2, Math.round(words(it.en) / 200)),
       publishAt: slotTime(index, schedule),
+      topic: TOPICS.some((t) => t.id === it.meta.topic)
+        ? it.meta.topic
+        : guide
+          ? 'body'
+          : 'stories',
+      weeks: it.meta.weeks ? String(it.meta.weeks) : '',
+      updated: /^\d{4}-\d{2}-\d{2}$/.test(String(it.meta.updated ?? '')) ? it.meta.updated : '',
+      description_hi: hindiSummary(it.hi),
     };
   });
+}
+
+/** A short Hindi description from the first paragraph of the Hindi text. */
+export function hindiSummary(hi) {
+  const para =
+    stripFirstH1(hi ?? '')
+      .split(/\n\s*\n/)
+      .map((p) => p.trim())
+      .find((p) => p && !/^[#>|_-]/.test(p)) ?? '';
+  const plain = para
+    .replace(/[*_`]/g, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (plain.length <= 158) return plain;
+  const cut = plain.slice(0, 157);
+  const end = Math.max(cut.lastIndexOf('।'), cut.lastIndexOf('. '));
+  return end > 80 ? cut.slice(0, end + 1) : `${cut.slice(0, cut.lastIndexOf(' '))}…`;
+}
+
+/**
+ * Slugs of related articles, best first: same topic, overlapping weeks, then a mix of guides
+ * and stories. The edge function shows the first three that are already published.
+ */
+export function relatedSlugs(a, all, max = 8) {
+  const span = (x) => {
+    const m = /^(\d+)-(\d+)$/.exec(x.weeks ?? '');
+    return m ? [Number(m[1]), Number(m[2])] : null;
+  };
+  const sa = span(a);
+  const score = (b) => {
+    let n = 0;
+    if (b.topic === a.topic) n += 4;
+    const sb = span(b);
+    if (sa && sb && sb[0] <= sa[1] && sa[0] <= sb[1]) n += 1.5;
+    if (b.meta?.slot !== a.meta?.slot) n += 0.5;
+    if (b.slug === 'what-is-garbh-sanskar') n += 0.5;
+    return n;
+  };
+  return all
+    .filter((b) => b.slug !== a.slug)
+    .map((b, i) => ({ slug: b.slug, n: score(b), i }))
+    .sort((x, y) => y.n - x.n || y.i - x.i)
+    .slice(0, max)
+    .map((x) => x.slug);
 }
 
 /** Questions under a "## Frequently asked questions" heading (### question, then the answer). */
@@ -141,55 +206,88 @@ export function faqFromMd(md) {
     .filter((f) => f.q && f.a);
 }
 
-function articlePage(a) {
-  const enBody = stripFirstH1(a.en);
-  const hiBody = stripFirstH1(a.hi);
-  const toc = headings(enBody);
-  const tocHi = headings(hiBody);
-  const faq = faqFromMd(enBody);
-  const url = `${SITE}/articles/${a.slug}/`;
-  const body = `      <article class="article">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="/articles/">Articles</a> › <span>${esc(a.category)}</span></nav>
-        <h1>${esc(a.title)}</h1>
-        ${a.title_hi ? `<p class="subtitle" lang="hi">${esc(a.title_hi)}</p>` : ''}
-        <p class="meta">${a.emoji} ${esc(a.category)} · ${a.readingMin} min read · <time datetime="${a.publishAt}" data-local-date>${a.publishAt.slice(0, 10)}</time></p>
+const FAQ_EN = /^## (?:Frequently asked questions|FAQ)\s*$/m;
+const FAQ_HI = /^## अक्सर पूछे जाने वाले सवाल\s*$/m;
+
+/**
+ * One article page, in English (/articles/<slug>/) or Hindi (/hi/articles/<slug>/).
+ * @param {any} a
+ * @param {'en' | 'hi'} lang
+ * @param {string[]} related  slugs for the "Read next" box (filled in by the edge function)
+ */
+function articlePage(a, lang = 'en', related = []) {
+  const hi = lang === 'hi';
+  const md = stripFirstH1(hi ? a.hi : a.en);
+  const toc = headings(md);
+  const faq = faqFromMd(hi ? md.replace(FAQ_HI, '## FAQ') : md.replace(FAQ_EN, '## FAQ'));
+  const path = articleUrl(a.slug, lang);
+  const url = SITE + path;
+  const title = hi ? a.title_hi : a.title;
+  const description = hi ? a.description_hi || a.description : a.description;
+  const modified = modifiedOf(a);
+  const updatedLine =
+    modified > a.publishAt.slice(0, 10)
+      ? ` · ${hi ? 'अपडेट' : 'Updated'} <time datetime="${modified}">${modified}</time>`
+      : '';
+  const other = a.hi
+    ? hi
+      ? `<p class="lang-link"><a href="${articleUrl(a.slug)}" lang="en" hreflang="en">Read in English →</a></p>`
+      : `<p class="lang-link"><a href="${articleUrl(a.slug, 'hi')}" lang="hi" hreflang="hi">हिंदी में पढ़ें →</a></p>`
+    : '';
+  const topic = TOPICS.find((t) => t.id === a.topic);
+  const body = `      <article class="article"${hi ? ' lang="hi"' : ''}>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="${articleUrl('', lang)}">${hi ? 'लेख' : 'Articles'}</a> › <a href="/start-here/#${a.topic}">${esc(topic ? (hi ? topic.hi : topic.en) : a.category)}</a></nav>
+        <h1>${esc(title)}</h1>
+        ${hi ? `<p class="subtitle" lang="en">${esc(a.title)}</p>` : a.title_hi ? `<p class="subtitle" lang="hi">${esc(a.title_hi)}</p>` : ''}
+        <p class="meta">${topic?.emoji ?? a.emoji} ${esc(topic ? (hi ? topic.hi : topic.en) : a.category)} · ${a.readingMin} ${hi ? 'मिनट' : 'min read'} · <time datetime="${a.publishAt}" data-local-date>${a.publishAt.slice(0, 10)}</time>${updatedLine}</p>
+        ${other}
         ${disclaimerBox()}
         <div class="key-points">
-          <p class="lead">${esc(a.description)}</p>
-          ${toc.length ? `<details open><summary>In this article</summary><ol data-lang="en">${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol><ol data-lang="hi" lang="hi">${tocHi.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></details>` : ''}
+          <p class="lead">${esc(description)}</p>
+          ${toc.length ? `<details open><summary>${hi ? 'इस लेख में' : 'In this article'}</summary><ol>${toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></details>` : ''}
         </div>
-        ${a.hi ? langToggle() : ''}
-        <div class="prose" data-lang="en">
-${renderMd(enBody)}
+        <div class="prose">
+${renderMd(md)}
         </div>
-        ${a.hi ? `<div class="prose" data-lang="hi" lang="hi">\n${renderMd(hiBody)}\n        </div>` : ''}
         ${disclaimerBox()}
-        ${shareBar(a.title)}
-        <p class="more"><a class="btn" href="/articles/">More articles</a></p>
-      </article>`;
+        ${shareBar(title, lang)}
+        <!--wt-related:${lang}:${related.join(',')}-->
+        <p class="more"><a class="btn" href="${articleUrl('', lang)}">${hi ? 'और लेख' : 'More articles'}</a> <a class="btn btn-ghost" href="/start-here/">${hi ? '🧭 विषय के अनुसार' : '🧭 Browse by topic'}</a></p>
+      </article>
+      ${waFloat(lang)}`;
+  const og = ogPathFor(a.slug);
   return page({
-    path: `/articles/${a.slug}/`,
+    path,
     active: '/articles/',
-    title: `${a.title} | Wombtales`,
-    description: a.description,
+    lang,
+    alternates: a.hi ? altLinks(articleUrl(a.slug), articleUrl(a.slug, 'hi')) : undefined,
+    title: `${title} | Wombtales`,
+    description,
     ogType: 'article',
+    ogImage: og,
     published: a.publishAt,
-    bilingual: Boolean(a.hi),
+    modified: modified > a.publishAt.slice(0, 10) ? modified : undefined,
     body,
     jsonLd: [
       {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: a.title,
-        alternativeHeadline: a.title_hi || undefined,
-        description: a.description,
+        headline: title,
+        alternativeHeadline: (hi ? a.title : a.title_hi) || undefined,
+        description,
         keywords: a.keyword,
-        inLanguage: a.hi ? ['en', 'hi'] : 'en',
+        inLanguage: lang,
+        articleSection: topic?.en,
         datePublished: a.publishAt,
-        dateModified: a.publishAt,
-        image: `${SITE}/og-image.png`,
+        dateModified: modified > a.publishAt.slice(0, 10) ? modified : a.publishAt,
+        image: SITE + og,
         isAccessibleForFree: true,
         mainEntityOfPage: url,
+        ...(a.hi
+          ? hi
+            ? { translationOfWork: { '@id': SITE + articleUrl(a.slug) } }
+            : { workTranslation: { '@id': SITE + articleUrl(a.slug, 'hi') } }
+          : {}),
         author: { '@type': 'Organization', name: 'Wombtales', url: SITE },
         publisher: {
           '@type': 'Organization',
@@ -198,14 +296,15 @@ ${renderMd(enBody)}
         },
       },
       breadcrumb([
-        ['Articles', '/articles/'],
-        [a.title, `/articles/${a.slug}/`],
+        [hi ? 'लेख' : 'Articles', articleUrl('', lang)],
+        [title, path],
       ]),
       ...(faq.length
         ? [
             {
               '@context': 'https://schema.org',
               '@type': 'FAQPage',
+              inLanguage: lang,
               mainEntity: faq.map((f) => ({
                 '@type': 'Question',
                 name: f.q,
@@ -262,6 +361,7 @@ function weekPage(s, prev, next) {
         <div class="prose" data-lang="hi" lang="hi-Latn"><h2>Is hafte</h2><ul>${devHi}</ul>
           <p>Har baby apni raftaar se badhta hai; yeh andaaze hain. Scan aapke doctor dekhte hain.</p>
           <blockquote>Mere chhote, is hafte tum ${esc(s.name.hinglish)} jitne bade ho. Main tumse roz aur zyada pyaar karti hoon.</blockquote></div>
+        <!--wt-week:${w}-->
         <nav class="pager" aria-label="Weeks">${prev ? `<a class="btn btn-ghost" href="/pregnancy-week/${prev.week}/">← Week ${prev.week}</a>` : '<span></span>'}${next ? `<a class="btn btn-ghost" href="/pregnancy-week/${next.week}/">Week ${next.week} →</a>` : ''}</nav>
         ${shareBar(title)}
       </article>`;
@@ -569,6 +669,9 @@ export function calendarPage(stories, thoughts, weekList) {
       </form>
       <section class="cal-result" data-cal-result hidden aria-live="polite"></section>
       ${disclaimerBox()}
+      <h2>Share the calendar</h2>
+      <p class="small">Sends the calendar page only; your date is never included.</p>
+      ${shareBar('Garbh Sanskar calendar: a story and a thought for every day of pregnancy')}
       <h2>All 280 days</h2>
       <p>Day 1 is the first day of your last period, the way doctors count pregnancy. Each day has its own story; stories in a series (like the Gita) come on following days.</p>
       <div class="stack">${rows.join('\n')}</div>
@@ -635,7 +738,12 @@ async function main() {
   for (const s of stories) await write(`/stories/${s.id}/`, storyPage(s));
   await write('/thoughts/', thoughtsHub(thoughts));
   await write('/calendar/', calendarPage(stories, thoughts, weekList));
-  if (WITH_ARTICLES) for (const a of articles) await write(`/articles/${a.slug}/`, articlePage(a));
+  if (WITH_ARTICLES)
+    for (const a of articles) {
+      const rel = relatedSlugs(a, articles);
+      await write(articleUrl(a.slug), articlePage(a, 'en', rel));
+      if (a.hi) await write(articleUrl(a.slug, 'hi'), articlePage(a, 'hi', rel));
+    }
 
   // Fallback search files for hosts without the edge function (no articles listed there).
   await write('/sitemap.xml', sitemapXml(staticUrls, [], new Date()));
@@ -643,15 +751,32 @@ async function main() {
 
   // Data for the edge function (schedule + page list).
   const meta = articles.map(
-    ({ slug, title, title_hi, description, category, emoji, readingMin, publishAt }) => ({
+    ({
       slug,
       title,
       title_hi,
       description,
+      description_hi,
       category,
       emoji,
       readingMin,
       publishAt,
+      topic,
+      weeks,
+      updated,
+    }) => ({
+      slug,
+      title,
+      title_hi: title_hi && articles.find((a) => a.slug === slug)?.hi ? title_hi : '',
+      description,
+      description_hi,
+      category,
+      emoji,
+      readingMin,
+      publishAt,
+      topic,
+      weeks,
+      updated,
     }),
   );
   await mkdir(join(ROOT, 'site/.generated'), { recursive: true });

@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में ANC जाँच: कौ�
 slug: antenatal-checkup-schedule-india
 keyword: 'antenatal check up schedule india'
 description: 'A simple guide to pregnancy check-ups in India: how many visits, the usual tests and scans, your MCP card, and questions to ask your doctor.'
+topic: trimesters
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 

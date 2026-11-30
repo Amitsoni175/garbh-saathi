@@ -6,6 +6,8 @@ title_hi: 'प्रेग्नेंसी में कितना पान
 slug: how-much-water-to-drink-during-pregnancy
 keyword: 'how much water to drink during pregnancy'
 description: 'How much water to drink during pregnancy, signs you need more, easy Indian drinks for summer and winter, and when to see the doctor.'
+topic: food
+weeks: 1-40
 status: draft (needs doctor review)
 ---
 
