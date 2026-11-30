@@ -6,35 +6,37 @@ status), then the English text, then the Hindi text.
 
 Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. ___` → `published`.
 
-| Day | Slot | File                                                                             | Status                     |
-| --- | ---- | -------------------------------------------------------------------------------- | -------------------------- |
-| 1   | A    | [day-01a-what-is-garbh-sanskar.md](day-01a-what-is-garbh-sanskar.md)             | draft, needs doctor review |
-| 1   | B    | [day-01b-our-story.md](day-01b-our-story.md)                                     | ready (OUR_STORY.md)       |
-| 2   | A    | [day-02a-pregnancy-week-by-week.md](day-02a-pregnancy-week-by-week.md)           | draft, needs doctor review |
-| 2   | B    | [day-02b-abhimanyu-story.md](day-02b-abhimanyu-story.md)                         | draft                      |
-| 3   | A    | [day-03a-first-trimester.md](day-03a-first-trimester.md)                         | draft, needs doctor review |
-| 3   | B    | [day-03b-five-minute-calm.md](day-03b-five-minute-calm.md)                       | draft, needs doctor review |
-| 4   | A    | [day-04a-morning-sickness.md](day-04a-morning-sickness.md)                       | draft, needs doctor review |
-| 4   | B    | [day-04b-gita-2-47-for-mothers.md](day-04b-gita-2-47-for-mothers.md)             | draft                      |
-| 5   | A    | [day-05a-iron-folic-acid.md](day-05a-iron-folic-acid.md)                         | draft, needs doctor review |
-| 5   | B    | [day-05b-talking-to-baby.md](day-05b-talking-to-baby.md)                         | draft                      |
-| 6   | A    | [day-06a-indian-pregnancy-diet.md](day-06a-indian-pregnancy-diet.md)             | draft, needs doctor review |
-| 6   | B    | [day-06b-dhruva-story.md](day-06b-dhruva-story.md)                               | draft                      |
-| 7   | A    | [day-07a-danger-signs.md](day-07a-danger-signs.md)                               | draft, needs doctor review |
-| 7   | B    | [day-07b-haryanvi-lok-geet.md](day-07b-haryanvi-lok-geet.md)                     | draft                      |
-| 8   | A    | [day-08a-second-trimester.md](day-08a-second-trimester.md)                       | draft, needs doctor review |
-| 8   | B    | [day-08b-garbh-sanskar-ragas.md](day-08b-garbh-sanskar-ragas.md)                 | draft                      |
-| 9   | A    | [day-09a-antenatal-checkup-schedule.md](day-09a-antenatal-checkup-schedule.md)   | draft, needs doctor review |
-| 9   | B    | [day-09b-prahlad-story.md](day-09b-prahlad-story.md)                             | draft                      |
-| 10  | A    | [day-10a-sleep-position-in-pregnancy.md](day-10a-sleep-position-in-pregnancy.md) | draft, needs doctor review |
-| 10  | B    | [day-10b-shlokas-for-pregnancy.md](day-10b-shlokas-for-pregnancy.md)             | draft                      |
-| 11  | A    | [day-11a-water-intake-in-pregnancy.md](day-11a-water-intake-in-pregnancy.md)     | draft, needs doctor review |
-| 11  | B    | [day-11b-teej-in-pregnancy.md](day-11b-teej-in-pregnancy.md)                     | draft                      |
-| 12  | A    | [day-12a-exercise-during-pregnancy.md](day-12a-exercise-during-pregnancy.md)     | draft, needs doctor review |
-| 12  | B    | [day-12b-krishna-butter-story.md](day-12b-krishna-butter-story.md)               | draft                      |
-| 13  | A    | [day-13a-baby-first-kicks.md](day-13a-baby-first-kicks.md)                       | draft, needs doctor review |
-| 13  | B    | [day-13b-kick-counting.md](day-13b-kick-counting.md)                             | draft, needs doctor review |
-| 14  | A    | [day-14a-back-pain-in-pregnancy.md](day-14a-back-pain-in-pregnancy.md)           | draft, needs doctor review |
-| 14  | B    | [day-14b-patience-in-pregnancy.md](day-14b-patience-in-pregnancy.md)             | draft                      |
-| 15  | A    | [day-15a-pregnancy-care-in-winter.md](day-15a-pregnancy-care-in-winter.md)       | draft, needs doctor review |
-| 15  | B    | [day-15b-sanjhi-haryanvi-art.md](day-15b-sanjhi-haryanvi-art.md)                 | draft                      |
+| Day | Slot | File                                                                                               | Status                     |
+| --- | ---- | -------------------------------------------------------------------------------------------------- | -------------------------- |
+| 1   | A    | [day-01a-what-is-garbh-sanskar.md](day-01a-what-is-garbh-sanskar.md)                               | draft, needs doctor review |
+| 1   | B    | [day-01b-our-story.md](day-01b-our-story.md)                                                       | ready (OUR_STORY.md)       |
+| 2   | A    | [day-02a-pregnancy-week-by-week.md](day-02a-pregnancy-week-by-week.md)                             | draft, needs doctor review |
+| 2   | B    | [day-02b-abhimanyu-story.md](day-02b-abhimanyu-story.md)                                           | draft                      |
+| 3   | A    | [day-03a-first-trimester.md](day-03a-first-trimester.md)                                           | draft, needs doctor review |
+| 3   | B    | [day-03b-five-minute-calm.md](day-03b-five-minute-calm.md)                                         | draft, needs doctor review |
+| 4   | A    | [day-04a-morning-sickness.md](day-04a-morning-sickness.md)                                         | draft, needs doctor review |
+| 4   | B    | [day-04b-gita-2-47-for-mothers.md](day-04b-gita-2-47-for-mothers.md)                               | draft                      |
+| 5   | A    | [day-05a-iron-folic-acid.md](day-05a-iron-folic-acid.md)                                           | draft, needs doctor review |
+| 5   | B    | [day-05b-talking-to-baby.md](day-05b-talking-to-baby.md)                                           | draft                      |
+| 6   | A    | [day-06a-indian-pregnancy-diet.md](day-06a-indian-pregnancy-diet.md)                               | draft, needs doctor review |
+| 6   | B    | [day-06b-dhruva-story.md](day-06b-dhruva-story.md)                                                 | draft                      |
+| 7   | A    | [day-07a-danger-signs.md](day-07a-danger-signs.md)                                                 | draft, needs doctor review |
+| 7   | B    | [day-07b-haryanvi-lok-geet.md](day-07b-haryanvi-lok-geet.md)                                       | draft                      |
+| 8   | A    | [day-08a-second-trimester.md](day-08a-second-trimester.md)                                         | draft, needs doctor review |
+| 8   | B    | [day-08b-garbh-sanskar-ragas.md](day-08b-garbh-sanskar-ragas.md)                                   | draft                      |
+| 9   | A    | [day-09a-antenatal-checkup-schedule.md](day-09a-antenatal-checkup-schedule.md)                     | draft, needs doctor review |
+| 9   | B    | [day-09b-prahlad-story.md](day-09b-prahlad-story.md)                                               | draft                      |
+| 10  | A    | [day-10a-sleep-position-in-pregnancy.md](day-10a-sleep-position-in-pregnancy.md)                   | draft, needs doctor review |
+| 10  | B    | [day-10b-shlokas-for-pregnancy.md](day-10b-shlokas-for-pregnancy.md)                               | draft                      |
+| 11  | A    | [day-11a-water-intake-in-pregnancy.md](day-11a-water-intake-in-pregnancy.md)                       | draft, needs doctor review |
+| 11  | B    | [day-11b-teej-in-pregnancy.md](day-11b-teej-in-pregnancy.md)                                       | draft                      |
+| 12  | A    | [day-12a-exercise-during-pregnancy.md](day-12a-exercise-during-pregnancy.md)                       | draft, needs doctor review |
+| 12  | B    | [day-12b-krishna-butter-story.md](day-12b-krishna-butter-story.md)                                 | draft                      |
+| 13  | A    | [day-13a-baby-first-kicks.md](day-13a-baby-first-kicks.md)                                         | draft, needs doctor review |
+| 13  | B    | [day-13b-kick-counting.md](day-13b-kick-counting.md)                                               | draft, needs doctor review |
+| 14  | A    | [day-14a-back-pain-in-pregnancy.md](day-14a-back-pain-in-pregnancy.md)                             | draft, needs doctor review |
+| 14  | B    | [day-14b-patience-in-pregnancy.md](day-14b-patience-in-pregnancy.md)                               | draft                      |
+| 15  | A    | [day-15a-pregnancy-care-in-winter.md](day-15a-pregnancy-care-in-winter.md)                         | draft, needs doctor review |
+| 15  | B    | [day-15b-sanjhi-haryanvi-art.md](day-15b-sanjhi-haryanvi-art.md)                                   | draft                      |
+| 16  | A    | [day-16a-anxiety-and-mood-swings-in-pregnancy.md](day-16a-anxiety-and-mood-swings-in-pregnancy.md) | draft, needs doctor review |
+| 16  | B    | [day-16b-letters-to-unborn-baby.md](day-16b-letters-to-unborn-baby.md)                             | draft                      |
