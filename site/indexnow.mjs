@@ -16,10 +16,15 @@ export function recentUrls(articles, now, hours) {
       const t = Date.parse(a.publishAt);
       return t <= now.getTime() && t > since;
     })
-    .map((a) => `${SITE}/articles/${a.slug}/`);
+    .flatMap((a) => [
+      `${SITE}/articles/${a.slug}/`,
+      ...(a.hi ? [`${SITE}/hi/articles/${a.slug}/`] : []),
+    ]);
   return [
     ...fresh,
     `${SITE}/articles/`,
+    `${SITE}/hi/articles/`,
+    `${SITE}/start-here/`,
     `${SITE}/sitemap.xml`,
     `${SITE}/feed.xml`,
     `${SITE}/llms.txt`,
