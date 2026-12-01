@@ -56,3 +56,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 15  | B    | [day-15b-sanjhi-haryanvi-art.md](day-15b-sanjhi-haryanvi-art.md)                                   | draft                      |
 | 16  | A    | [day-16a-anxiety-and-mood-swings-in-pregnancy.md](day-16a-anxiety-and-mood-swings-in-pregnancy.md) | draft, needs doctor review |
 | 16  | B    | [day-16b-letters-to-unborn-baby.md](day-16b-letters-to-unborn-baby.md)                             | draft                      |
+| 17  | A    | [day-17a-gestational-diabetes-glucose-test.md](day-17a-gestational-diabetes-glucose-test.md)       | draft, needs doctor review |
+| 17  | B    | [day-17b-savitri-story.md](day-17b-savitri-story.md)                                               | draft                      |
