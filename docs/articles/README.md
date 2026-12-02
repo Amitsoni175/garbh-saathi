@@ -58,3 +58,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 16  | B    | [day-16b-letters-to-unborn-baby.md](day-16b-letters-to-unborn-baby.md)                             | draft                      |
 | 17  | A    | [day-17a-gestational-diabetes-glucose-test.md](day-17a-gestational-diabetes-glucose-test.md)       | draft, needs doctor review |
 | 17  | B    | [day-17b-savitri-story.md](day-17b-savitri-story.md)                                               | draft                      |
+| 18  | A    | [day-18a-blood-pressure-in-pregnancy.md](day-18a-blood-pressure-in-pregnancy.md)                   | draft, needs doctor review |
+| 18  | B    | [day-18b-puzzles-for-pregnant-women.md](day-18b-puzzles-for-pregnant-women.md)                     | draft                      |
