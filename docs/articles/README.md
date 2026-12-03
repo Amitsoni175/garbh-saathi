@@ -60,3 +60,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 17  | B    | [day-17b-savitri-story.md](day-17b-savitri-story.md)                                               | draft                      |
 | 18  | A    | [day-18a-blood-pressure-in-pregnancy.md](day-18a-blood-pressure-in-pregnancy.md)                   | draft, needs doctor review |
 | 18  | B    | [day-18b-puzzles-for-pregnant-women.md](day-18b-puzzles-for-pregnant-women.md)                     | draft                      |
+| 19  | A    | [day-19a-third-trimester.md](day-19a-third-trimester.md)                                           | draft, needs doctor review |
+| 19  | B    | [day-19b-godh-bharai.md](day-19b-godh-bharai.md)                                                   | draft                      |
