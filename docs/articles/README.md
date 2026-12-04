@@ -62,3 +62,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 18  | B    | [day-18b-puzzles-for-pregnant-women.md](day-18b-puzzles-for-pregnant-women.md)                     | draft                      |
 | 19  | A    | [day-19a-third-trimester.md](day-19a-third-trimester.md)                                           | draft, needs doctor review |
 | 19  | B    | [day-19b-godh-bharai.md](day-19b-godh-bharai.md)                                                   | draft                      |
+| 20  | A    | [day-20a-hospital-bag-checklist.md](day-20a-hospital-bag-checklist.md)                             | draft, needs doctor review |
+| 20  | B    | [day-20b-loriyan-lullabies.md](day-20b-loriyan-lullabies.md)                                       | draft                      |
