@@ -64,3 +64,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 19  | B    | [day-19b-godh-bharai.md](day-19b-godh-bharai.md)                                                   | draft                      |
 | 20  | A    | [day-20a-hospital-bag-checklist.md](day-20a-hospital-bag-checklist.md)                             | draft, needs doctor review |
 | 20  | B    | [day-20b-loriyan-lullabies.md](day-20b-loriyan-lullabies.md)                                       | draft                      |
+| 21  | A    | [day-21a-signs-of-labour.md](day-21a-signs-of-labour.md)                                           | draft, needs doctor review |
+| 21  | B    | [day-21b-husband-role-in-pregnancy.md](day-21b-husband-role-in-pregnancy.md)                       | draft                      |
