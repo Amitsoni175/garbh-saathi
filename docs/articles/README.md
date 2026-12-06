@@ -66,3 +66,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 20  | B    | [day-20b-loriyan-lullabies.md](day-20b-loriyan-lullabies.md)                                       | draft                      |
 | 21  | A    | [day-21a-signs-of-labour.md](day-21a-signs-of-labour.md)                                           | draft, needs doctor review |
 | 21  | B    | [day-21b-husband-role-in-pregnancy.md](day-21b-husband-role-in-pregnancy.md)                       | draft                      |
+| 22  | A    | [day-22a-ghee-in-pregnancy.md](day-22a-ghee-in-pregnancy.md)                                       | draft, needs doctor review |
+| 22  | B    | [day-22b-kalpana-chawla-story.md](day-22b-kalpana-chawla-story.md)                                 | draft                      |
