@@ -68,3 +68,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 21  | B    | [day-21b-husband-role-in-pregnancy.md](day-21b-husband-role-in-pregnancy.md)                       | draft                      |
 | 22  | A    | [day-22a-ghee-in-pregnancy.md](day-22a-ghee-in-pregnancy.md)                                       | draft, needs doctor review |
 | 22  | B    | [day-22b-kalpana-chawla-story.md](day-22b-kalpana-chawla-story.md)                                 | draft                      |
+| 23  | A    | [day-23a-swelling-in-feet.md](day-23a-swelling-in-feet.md)                                         | draft, needs doctor review |
+| 23  | B    | [day-23b-mantra-chanting-in-pregnancy.md](day-23b-mantra-chanting-in-pregnancy.md)                 | draft                      |
