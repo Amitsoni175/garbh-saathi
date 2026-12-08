@@ -70,3 +70,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 22  | B    | [day-22b-kalpana-chawla-story.md](day-22b-kalpana-chawla-story.md)                                 | draft                      |
 | 23  | A    | [day-23a-swelling-in-feet.md](day-23a-swelling-in-feet.md)                                         | draft, needs doctor review |
 | 23  | B    | [day-23b-mantra-chanting-in-pregnancy.md](day-23b-mantra-chanting-in-pregnancy.md)                 | draft                      |
+| 24  | A    | [day-24a-travel-during-pregnancy.md](day-24a-travel-during-pregnancy.md)                           | draft, needs doctor review |
+| 24  | B    | [day-24b-phogat-sisters-story.md](day-24b-phogat-sisters-story.md)                                 | draft                      |
