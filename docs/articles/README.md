@@ -72,3 +72,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 23  | B    | [day-23b-mantra-chanting-in-pregnancy.md](day-23b-mantra-chanting-in-pregnancy.md)                 | draft                      |
 | 24  | A    | [day-24a-travel-during-pregnancy.md](day-24a-travel-during-pregnancy.md)                           | draft, needs doctor review |
 | 24  | B    | [day-24b-phogat-sisters-story.md](day-24b-phogat-sisters-story.md)                                 | draft                      |
+| 25  | A    | [day-25a-screen-time-and-sleep.md](day-25a-screen-time-and-sleep.md)                               | draft, needs doctor review |
+| 25  | B    | [day-25b-gratitude-practice.md](day-25b-gratitude-practice.md)                                     | draft                      |
