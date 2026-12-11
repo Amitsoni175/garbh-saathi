@@ -76,3 +76,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 25  | B    | [day-25b-gratitude-practice.md](day-25b-gratitude-practice.md)                                       | draft                            |
 | 26  | A    | [day-26a-government-schemes-for-pregnant-women.md](day-26a-government-schemes-for-pregnant-women.md) | draft, check latest scheme rules |
 | 26  | B    | [day-26b-ramanujan-story.md](day-26b-ramanujan-story.md)                                             | draft                            |
+| 27  | A    | [day-27a-normal-delivery-vs-c-section.md](day-27a-normal-delivery-vs-c-section.md)                   | draft, needs doctor review       |
+| 27  | B    | [day-27b-bhramari-pranayama.md](day-27b-bhramari-pranayama.md)                                       | draft                            |
