@@ -78,3 +78,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 26  | B    | [day-26b-ramanujan-story.md](day-26b-ramanujan-story.md)                                             | draft                            |
 | 27  | A    | [day-27a-normal-delivery-vs-c-section.md](day-27a-normal-delivery-vs-c-section.md)                   | draft, needs doctor review       |
 | 27  | B    | [day-27b-bhramari-pranayama.md](day-27b-bhramari-pranayama.md)                                       | draft                            |
+| 28  | A    | [day-28a-breastfeeding-tips.md](day-28a-breastfeeding-tips.md)                                       | draft, needs doctor review       |
+| 28  | B    | [day-28b-panchatantra-stories.md](day-28b-panchatantra-stories.md)                                   | draft                            |
