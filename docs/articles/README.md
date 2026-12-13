@@ -80,3 +80,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 27  | B    | [day-27b-bhramari-pranayama.md](day-27b-bhramari-pranayama.md)                                       | draft                            |
 | 28  | A    | [day-28a-breastfeeding-tips.md](day-28a-breastfeeding-tips.md)                                       | draft, needs doctor review       |
 | 28  | B    | [day-28b-panchatantra-stories.md](day-28b-panchatantra-stories.md)                                   | draft                            |
+| 29  | A    | [day-29a-sawa-mahina-postpartum-care.md](day-29a-sawa-mahina-postpartum-care.md)                     | draft, needs doctor review       |
+| 29  | B    | [day-29b-kevat-and-ram.md](day-29b-kevat-and-ram.md)                                                 | draft                            |
