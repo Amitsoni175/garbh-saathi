@@ -82,3 +82,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 28  | B    | [day-28b-panchatantra-stories.md](day-28b-panchatantra-stories.md)                                   | draft                            |
 | 29  | A    | [day-29a-sawa-mahina-postpartum-care.md](day-29a-sawa-mahina-postpartum-care.md)                     | draft, needs doctor review       |
 | 29  | B    | [day-29b-kevat-and-ram.md](day-29b-kevat-and-ram.md)                                                 | draft                            |
+| 30  | A    | [day-30a-pregnancy-app-privacy.md](day-30a-pregnancy-app-privacy.md)                                 | draft                            |
+| 30  | B    | [day-30b-30-days-of-wombtales.md](day-30b-30-days-of-wombtales.md)                                   | draft                            |
