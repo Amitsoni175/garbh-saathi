@@ -84,3 +84,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 29  | B    | [day-29b-kevat-and-ram.md](day-29b-kevat-and-ram.md)                                                 | draft                            |
 | 30  | A    | [day-30a-pregnancy-app-privacy.md](day-30a-pregnancy-app-privacy.md)                                 | draft                            |
 | 30  | B    | [day-30b-30-days-of-wombtales.md](day-30b-30-days-of-wombtales.md)                                   | draft                            |
+| 31  | A    | [day-31a-acidity-in-pregnancy.md](day-31a-acidity-in-pregnancy.md)                                   | draft, needs doctor review       |
+| 31  | B    | [day-31b-mary-kom-story.md](day-31b-mary-kom-story.md)                                               | draft                            |
