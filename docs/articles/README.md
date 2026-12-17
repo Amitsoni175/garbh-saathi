@@ -88,3 +88,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 31  | B    | [day-31b-mary-kom-story.md](day-31b-mary-kom-story.md)                                               | draft                               |
 | 32  | A    | [day-32a-leg-cramps-at-night.md](day-32a-leg-cramps-at-night.md)                                     | draft, needs doctor review          |
 | 32  | B    | [day-32b-lohri-in-pregnancy.md](day-32b-lohri-in-pregnancy.md)                                       | draft, check this year's Lohri date |
+| 33  | A    | [day-33a-constipation-in-pregnancy.md](day-33a-constipation-in-pregnancy.md)                         | draft, needs doctor review          |
+| 33  | B    | [day-33b-savitribai-phule-story.md](day-33b-savitribai-phule-story.md)                               | draft                               |
