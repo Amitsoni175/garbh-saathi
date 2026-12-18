@@ -90,3 +90,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 32  | B    | [day-32b-lohri-in-pregnancy.md](day-32b-lohri-in-pregnancy.md)                                       | draft, check this year's Lohri date |
 | 33  | A    | [day-33a-constipation-in-pregnancy.md](day-33a-constipation-in-pregnancy.md)                         | draft, needs doctor review          |
 | 33  | B    | [day-33b-savitribai-phule-story.md](day-33b-savitribai-phule-story.md)                               | draft                               |
+| 34  | A    | [day-34a-protein-for-vegetarian-pregnancy.md](day-34a-protein-for-vegetarian-pregnancy.md)           | draft, needs doctor review          |
+| 34  | B    | [day-34b-apj-abdul-kalam-story.md](day-34b-apj-abdul-kalam-story.md)                                 | draft                               |
