@@ -94,3 +94,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 34  | B    | [day-34b-apj-abdul-kalam-story.md](day-34b-apj-abdul-kalam-story.md)                                 | draft                               |
 | 35  | A    | [day-35a-stretch-marks-in-pregnancy.md](day-35a-stretch-marks-in-pregnancy.md)                       | draft, needs doctor review          |
 | 35  | B    | [day-35b-hanuman-chalisa-in-pregnancy.md](day-35b-hanuman-chalisa-in-pregnancy.md)                   | draft                               |
+| 36  | A    | [day-36a-headache-in-pregnancy.md](day-36a-headache-in-pregnancy.md)                                 | draft, needs doctor review          |
+| 36  | B    | [day-36b-shabari-story.md](day-36b-shabari-story.md)                                                 | draft                               |
