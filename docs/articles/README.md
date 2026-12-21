@@ -96,3 +96,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 35  | B    | [day-35b-hanuman-chalisa-in-pregnancy.md](day-35b-hanuman-chalisa-in-pregnancy.md)                   | draft                               |
 | 36  | A    | [day-36a-headache-in-pregnancy.md](day-36a-headache-in-pregnancy.md)                                 | draft, needs doctor review          |
 | 36  | B    | [day-36b-shabari-story.md](day-36b-shabari-story.md)                                                 | draft                               |
+| 37  | A    | [day-37a-dry-fruits-in-pregnancy.md](day-37a-dry-fruits-in-pregnancy.md)                             | draft, needs doctor review          |
+| 37  | B    | [day-37b-ganesha-kartikeya-story.md](day-37b-ganesha-kartikeya-story.md)                             | draft                               |
