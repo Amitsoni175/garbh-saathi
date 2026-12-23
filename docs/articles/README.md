@@ -100,3 +100,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 37  | B    | [day-37b-ganesha-kartikeya-story.md](day-37b-ganesha-kartikeya-story.md)                             | draft                               |
 | 38  | A    | [day-38a-weight-gain-in-pregnancy.md](day-38a-weight-gain-in-pregnancy.md)                           | draft, needs doctor review          |
 | 38  | B    | [day-38b-krishna-sudama-story.md](day-38b-krishna-sudama-story.md)                                   | draft                               |
+| 39  | A    | [day-39a-frequent-urination-in-pregnancy.md](day-39a-frequent-urination-in-pregnancy.md)             | draft, needs doctor review          |
+| 39  | B    | [day-39b-ram-and-the-squirrel-story.md](day-39b-ram-and-the-squirrel-story.md)                       | draft                               |
