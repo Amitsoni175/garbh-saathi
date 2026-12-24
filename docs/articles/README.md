@@ -102,3 +102,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 38  | B    | [day-38b-krishna-sudama-story.md](day-38b-krishna-sudama-story.md)                                   | draft                               |
 | 39  | A    | [day-39a-frequent-urination-in-pregnancy.md](day-39a-frequent-urination-in-pregnancy.md)             | draft, needs doctor review          |
 | 39  | B    | [day-39b-ram-and-the-squirrel-story.md](day-39b-ram-and-the-squirrel-story.md)                       | draft                               |
+| 40  | A    | [day-40a-coconut-water-in-pregnancy.md](day-40a-coconut-water-in-pregnancy.md)                       | draft, needs doctor review          |
+| 40  | B    | [day-40b-gargi-vachaknavi-story.md](day-40b-gargi-vachaknavi-story.md)                               | draft                               |
