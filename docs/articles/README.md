@@ -104,3 +104,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 39  | B    | [day-39b-ram-and-the-squirrel-story.md](day-39b-ram-and-the-squirrel-story.md)                       | draft                               |
 | 40  | A    | [day-40a-coconut-water-in-pregnancy.md](day-40a-coconut-water-in-pregnancy.md)                       | draft, needs doctor review          |
 | 40  | B    | [day-40b-gargi-vachaknavi-story.md](day-40b-gargi-vachaknavi-story.md)                               | draft                               |
+| 41  | A    | [day-41a-breathlessness-in-pregnancy.md](day-41a-breathlessness-in-pregnancy.md)                     | draft, needs doctor review          |
+| 41  | B    | [day-41b-cv-raman-story.md](day-41b-cv-raman-story.md)                                               | draft                               |
