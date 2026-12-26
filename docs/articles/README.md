@@ -106,3 +106,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 40  | B    | [day-40b-gargi-vachaknavi-story.md](day-40b-gargi-vachaknavi-story.md)                               | draft                               |
 | 41  | A    | [day-41a-breathlessness-in-pregnancy.md](day-41a-breathlessness-in-pregnancy.md)                     | draft, needs doctor review          |
 | 41  | B    | [day-41b-cv-raman-story.md](day-41b-cv-raman-story.md)                                               | draft                               |
+| 42  | A    | [day-42a-itching-in-pregnancy.md](day-42a-itching-in-pregnancy.md)                                   | draft, needs doctor review          |
+| 42  | B    | [day-42b-neeraj-chopra-story.md](day-42b-neeraj-chopra-story.md)                                     | draft                               |
