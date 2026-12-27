@@ -9,6 +9,7 @@ description: 'Garbh Sanskar explained simply: what it is, what it is not, and ea
 topic: garbh-sanskar
 weeks: 1-40
 status: draft (needs doctor review)
+updated: 2026-12-27
 ---
 
 # What is Garbh Sanskar? A simple, honest guide
@@ -57,6 +58,29 @@ You don't need an expensive course. Ten to fifteen minutes a day is enough:
 6. **A small happy activity.** A puzzle, drawing a rangoli, writing a letter to baby.
 7. **Rest, good food and your tablets.** These count as Garbh Sanskar too.
 
+## Frequently asked questions
+
+### When should I start Garbh Sanskar?
+
+You can start whenever you like, even on the day you find out you're pregnant. It's never "too late":
+a story, a song or a few calm minutes are good for you at any week.
+
+### Is Garbh Sanskar scientifically proven?
+
+Claims about a higher IQ or a "perfect" baby are not proven. But many parts of it are simply good
+care: babies can hear sounds from around 18 weeks (NHS), and rest, good food, calm and family support
+help the mother's health.
+
+### Can the father and family do Garbh Sanskar too?
+
+Yes. Your baby can hear the father's and family's voices too, and a supportive, peaceful home is one of
+the best gifts for a mother-to-be. Ask your partner to read a story or sing to the bump.
+
+### Do I need to pay for a Garbh Sanskar course?
+
+No. Stories, shlokas, music, talking to your baby and good antenatal care are all free. Be careful of
+courses that promise a "genius" baby or ask for a lot of money.
+
 ## A gentle reminder
 
 Garbh Sanskar is not a test you can fail. Some days you'll be tired, and that's okay. The love you
@@ -67,7 +91,7 @@ _Please check with your doctor before starting any new exercise, diet or practic
 **Try it in Wombtales:** every day the app gives you one shloka, one story, one small game, a raga
 and a talk-to-baby idea, each taking a minute or two. Free, private and offline.
 
-**Sources:** NHS: Your baby's development week by week; WHO recommendations on antenatal care for a
+**Sources:** NHS: Your baby's development week by week (hearing from about 18 weeks); WHO recommendations on antenatal care for a
 positive pregnancy experience (2016); Ministry of Health & Family Welfare, India: PCPNDT Act.
 
 ---
@@ -112,6 +136,28 @@ _गर्भ_ यानी कोख, और _संस्कार_ यान�
 5. **धीमी साँसें**: पाँच मिनट, साँस कभी न रोकें।
 6. **कोई छोटा खुशी का काम**: पहेली, रंगोली, बच्चे को चिट्ठी।
 7. **आराम, अच्छा खाना और समय पर गोलियाँ**। यह भी गर्भ संस्कार है।
+
+## अक्सर पूछे जाने वाले सवाल
+
+### गर्भ संस्कार कब शुरू करें?
+
+जब चाहें शुरू कर सकती हैं, उसी दिन से भी जब पता चले कि आप गर्भवती हैं। यह कभी "देर" नहीं होता: एक कहानी,
+एक गीत या कुछ शांत मिनट किसी भी हफ़्ते में आपके लिए अच्छे हैं।
+
+### क्या गर्भ संस्कार विज्ञान से साबित है?
+
+ज़्यादा IQ या "परफ़ेक्ट" बच्चे के दावे साबित नहीं हैं। पर इसके कई हिस्से बस अच्छी देखभाल हैं: बच्चा लगभग 18
+हफ़्ते से आवाज़ें सुन सकता है (NHS), और आराम, अच्छा खाना, शांति और परिवार का साथ माँ की सेहत में मदद करते हैं।
+
+### क्या पिता और परिवार भी गर्भ संस्कार कर सकते हैं?
+
+हाँ। बच्चा पिता और परिवार की आवाज़ें भी सुन सकता है, और प्यार भरा, शांत घर गर्भवती माँ के लिए सबसे अच्छे
+तोहफ़ों में से एक है। अपने साथी से पेट के पास कहानी पढ़ने या गाने को कहिए।
+
+### क्या गर्भ संस्कार कोर्स के लिए पैसे देने ज़रूरी हैं?
+
+नहीं। कहानियाँ, श्लोक, संगीत, बच्चे से बातें और अच्छी प्रेग्नेंसी जाँच, सब मुफ़्त हैं। "जीनियस" बच्चे का वादा
+करने वाले या बहुत पैसे माँगने वाले कोर्स से सावधान रहिए।
 
 ## एक प्यारी सी बात
 
