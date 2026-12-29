@@ -112,3 +112,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 43  | B    | [day-43b-sardar-patel-story.md](day-43b-sardar-patel-story.md)                                       | draft                               |
 | 44  | A    | [day-44a-bleeding-gums-in-pregnancy.md](day-44a-bleeding-gums-in-pregnancy.md)                       | draft, needs doctor review          |
 | 44  | B    | [day-44b-bhagirath-ganga-story.md](day-44b-bhagirath-ganga-story.md)                                 | draft                               |
+| 45  | A    | [day-45a-dizziness-in-pregnancy.md](day-45a-dizziness-in-pregnancy.md)                               | draft, needs doctor review          |
+| 45  | B    | [day-45b-govardhan-story.md](day-45b-govardhan-story.md)                                             | draft                               |
