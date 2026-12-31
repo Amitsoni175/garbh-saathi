@@ -116,3 +116,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 45  | B    | [day-45b-govardhan-story.md](day-45b-govardhan-story.md)                                             | draft                               |
 | 46  | A    | [day-46a-calcium-in-pregnancy.md](day-46a-calcium-in-pregnancy.md)                                   | draft, needs doctor review          |
 | 46  | B    | [day-46b-lav-kush-story.md](day-46b-lav-kush-story.md)                                               | draft                               |
+| 47  | A    | [day-47a-foods-to-avoid-in-pregnancy.md](day-47a-foods-to-avoid-in-pregnancy.md)                     | draft, needs doctor review          |
+| 47  | B    | [day-47b-saina-nehwal-story.md](day-47b-saina-nehwal-story.md)                                       | draft                               |
