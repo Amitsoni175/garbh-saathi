@@ -118,3 +118,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 46  | B    | [day-46b-lav-kush-story.md](day-46b-lav-kush-story.md)                                               | draft                               |
 | 47  | A    | [day-47a-foods-to-avoid-in-pregnancy.md](day-47a-foods-to-avoid-in-pregnancy.md)                     | draft, needs doctor review          |
 | 47  | B    | [day-47b-saina-nehwal-story.md](day-47b-saina-nehwal-story.md)                                       | draft                               |
+| 48  | A    | [day-48a-c-section-recovery.md](day-48a-c-section-recovery.md)                                       | draft, needs doctor review          |
+| 48  | B    | [day-48b-sakshi-malik-story.md](day-48b-sakshi-malik-story.md)                                       | draft                               |
