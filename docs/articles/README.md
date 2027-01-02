@@ -120,3 +120,5 @@ Status values: `draft` → `draft (needs doctor review)` → `reviewed by Dr. __
 | 47  | B    | [day-47b-saina-nehwal-story.md](day-47b-saina-nehwal-story.md)                                       | draft                               |
 | 48  | A    | [day-48a-c-section-recovery.md](day-48a-c-section-recovery.md)                                       | draft, needs doctor review          |
 | 48  | B    | [day-48b-sakshi-malik-story.md](day-48b-sakshi-malik-story.md)                                       | draft                               |
+| 49  | A    | [day-49a-newborn-care-first-week.md](day-49a-newborn-care-first-week.md)                             | draft, needs doctor review          |
+| 49  | B    | [day-49b-bachendri-pal-story.md](day-49b-bachendri-pal-story.md)                                     | draft                               |
